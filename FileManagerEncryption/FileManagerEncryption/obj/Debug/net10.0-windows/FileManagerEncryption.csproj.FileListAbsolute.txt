@@ -1,0 +1,16 @@
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\bin\Debug\net10.0-windows\FileManagerEncryption.exe
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\bin\Debug\net10.0-windows\FileManagerEncryption.deps.json
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\bin\Debug\net10.0-windows\FileManagerEncryption.runtimeconfig.json
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\bin\Debug\net10.0-windows\FileManagerEncryption.runtimeconfig.dev.json
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\bin\Debug\net10.0-windows\FileManagerEncryption.dll
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\bin\Debug\net10.0-windows\FileManagerEncryption.pdb
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileManagerEncryption.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileManagerEncryption.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileManagerEncryption.AssemblyInfo.cs
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileManagerEncryption.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileManagerEncryption.dll
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\refint\FileManagerEncryption.dll
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileManagerEncryption.pdb
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileManagerEncryption.genruntimeconfig.cache
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\ref\FileManagerEncryption.dll
+C:\Users\User\Downloads\FileManagerEncryption\FileManagerEncryption\obj\Debug\net10.0-windows\FileMana.1B9B7C01.Up2Date
